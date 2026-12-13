@@ -1,4 +1,4 @@
-FROM FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:21-jdk
 
 # JAR 파일이 저장될 작업 디렉토리 설정
 WORKDIR /app
